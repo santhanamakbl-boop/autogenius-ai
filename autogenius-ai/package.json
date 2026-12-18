@@ -1,0 +1,16 @@
+{
+  "name": "autogenius-ai",
+  "version": "2.0.0",
+  "description": "AutoGenius AI — Automotive recommendation platform with real vehicle photography and interactive Voice AI consultant",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "seed": "node server/db/seed.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}

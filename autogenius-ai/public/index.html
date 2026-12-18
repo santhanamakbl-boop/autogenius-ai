@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>AutoGenius AI — Automotive Consultant &amp; Voice Assistant</title>
+  <meta name="description" content="AutoGenius AI is an automotive recommendation platform for India with verified vehicle photography and an interactive Voice AI consultant." />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <nav aria-label="Main">
+    <span class="logo" role="button" tabindex="0" onclick="window.AutoGenius.go('home')">AutoGenius<i> AI</i></span>
+    <button data-v="home">Home</button>
+    <button data-v="discover">Discover</button>
+    <button data-v="finder">Car Finder</button>
+    <button data-v="compare">Compare</button>
+    <button data-v="assistant">Voice AI</button>
+    <button data-v="emi">EMI</button>
+    <button data-v="saved">Dashboard</button>
+    <button id="th" aria-label="Toggle theme">Theme</button>
+  </nav>
+
+  <main id="app"></main>
+
+  <div id="voice-root"></div>
+  <div id="lightbox-root"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
